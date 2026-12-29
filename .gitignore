@@ -15,3 +15,6 @@ dist/
 .backup/
 *.log
 .DS_Store
+
+# Day 25: the client build needs this on Render. It holds no secrets.
+!client/.env.production
